@@ -1,0 +1,82 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "IBM Plex Sans Arabic", "Segoe UI", Tahoma, Arial, system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-emergency: #DC2626;
+  --color-warning: #D97706;
+  --color-safe: #059669;
+  --color-medical: #0284C7;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+
+  button, a, input, select, textarea {
+    outline-color: #0284C7;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Dedicated print roots are hidden on screen unless shown inside a modal preview */
+.print-only-sheet {
+  display: none;
+}
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 10mm;
+  }
+
+  html,
+  body {
+    background: #FFFFFF !important;
+    color: #0F172A !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  /* Targeted print mode for the A4 Lab Wall Emergency Card */
+  body[data-print-mode="wall-poster"] .app-shell-root,
+  body[data-print-mode="wall-poster"] .print-handover-root {
+    display: none !important;
+  }
+  body[data-print-mode="wall-poster"] .print-wall-poster-root {
+    display: block !important;
+  }
+
+  /* Targeted print mode for the EMS / Hospital Medical Handover Card */
+  body[data-print-mode="handover"] .app-shell-root,
+  body[data-print-mode="handover"] .print-wall-poster-root {
+    display: none !important;
+  }
+  body[data-print-mode="handover"] .print-handover-root {
+    display: block !important;
+  }
+}
