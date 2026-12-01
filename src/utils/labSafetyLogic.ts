@@ -452,8 +452,8 @@ export function buildCustomSdsRecord(input: CustomSdsInput): ChemicalSds {
     firstAid: {
       eye: input.section4FirstAid.trim(),
       skin: `غسل فوري بالماء الجاري لمدة ${input.washMinutes} دقيقة على الأقل ونزع الملابس الملوثة. ${input.section4FirstAid.trim()}`,
-      inhalation: 'نقل المصاب للهواء الطلق فوراً ومراقبة التنفس والاتصال بـ 9999 عند الضرورة.',
-      ingestion: 'عدم تحفيز القيء نهائياً والاتصال بـ 9999 أو نقل المصاب للمستشفى مع إرفاق صحيفة SDS.',
+      inhalation: 'نقل المصاب للهواء الطلق فوراً ومراقبة التنفس والاتصال بـ 9991 عند الضرورة.',
+      ingestion: 'عدم تحفيز القيء نهائياً والاتصال بـ 9991 أو نقل المصاب للمستشفى مع إرفاق صحيفة SDS.',
       linkedProtocolId: 'eye-chemical-splash',
     },
     spillControl: input.section6Spill.trim(),
@@ -796,7 +796,7 @@ export function formatTareReportText(report: SavedIncidentReport): string {
   }
 
   lines.push(
-    `الاتصال بالدفاع المدني والإسعاف (9999): ${report.called9999 ? 'نعم' : 'لا'}`,
+    `الاتصال بالدفاع المدني والإسعاف (9991): ${report.called9999 ? 'نعم' : 'لا'}`,
     `إبلاغ الصحة المدرسية/الممرض: ${report.notifiedHealthNurse ? 'نعم' : 'لا'}`,
     `الإجراءات الإسعافية والوقائية المنفذة:`,
     report.actionsTaken,

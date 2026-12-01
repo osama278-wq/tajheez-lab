@@ -250,15 +250,15 @@ export function EmergencyStickyBar({
             <span className="hidden xl:inline">بطاقة الجدار</span>
           </button>
 
-          {/* Oman 9999 & Tare' Button */}
+          {/* Oman 9991 & Tare' Button */}
           <button
             type="button"
             onClick={onOpenEmergencyModal}
             className="h-8 sm:h-10 px-2 sm:px-3.5 rounded-lg border border-[#DC2626] bg-red-50 dark:bg-red-950/50 text-[#DC2626] dark:text-red-400 hover:bg-red-100 dark:hover:bg-red-950 transition-colors inline-flex items-center gap-1 sm:gap-1.5 text-xs sm:text-sm font-bold whitespace-nowrap shrink-0 cursor-pointer"
-            aria-label="طوارئ عُمان 9999 ومرجع نظام طارئ"
+            aria-label="طوارئ عُمان 9991 ومرجع نظام طارئ"
           >
             <PhoneCall className="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" aria-hidden="true" />
-            <span className="font-mono tabular-nums tracking-tight">9999</span>
+            <span className="font-mono tabular-nums tracking-tight">9991</span>
             <span className="hidden sm:inline text-xs font-semibold text-red-800 dark:text-red-300">
               · طارئ
             </span>
@@ -316,7 +316,7 @@ export function EmergencyStickyBar({
           <div className="mt-2 flex items-center justify-between gap-2 text-[11px] text-slate-500 dark:text-slate-400">
             <span className="inline-flex items-center gap-1">
               <AlertTriangle className="w-3.5 h-3.5 text-[#D97706] shrink-0" />
-              <span>للحالات الحرجة اتصل بـ 9999</span>
+              <span>للحالات الحرجة اتصل بـ 9991</span>
             </span>
             <button
               type="button"

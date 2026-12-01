@@ -110,7 +110,7 @@ export function DashboardView({
               onClick={onOpenEmergencyModal}
               className="font-mono font-bold text-[#DC2626] dark:text-red-400 underline underline-offset-4 cursor-pointer"
             >
-              9999
+              9991
             </button>
           </div>
           <span aria-hidden="true" className="text-slate-300 dark:text-slate-700">

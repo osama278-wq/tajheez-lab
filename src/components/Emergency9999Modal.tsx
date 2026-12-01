@@ -57,7 +57,7 @@ export function Emergency9999Modal({
             <ShieldAlert className="w-6 h-6 shrink-0" aria-hidden="true" />
             <div>
               <h2 id="emergency-modal-title" className="text-lg font-bold">
-                مركز الطوارئ العُماني (9999) ومرجع نظام (طارئ)
+                مركز الطوارئ العُماني (9991) ومرجع نظام (طارئ)
               </h2>
               <p className="text-xs text-red-100 mt-0.5">
                 الهيئة العامة للدفاع المدني والإسعاف · وزارة التربية والتعليم بسلطنة عُمان
@@ -83,18 +83,18 @@ export function Emergency9999Modal({
                 الخط الساخن المعتمد للطوارئ في سلطنة عُمان
               </div>
               <div className="text-3xl font-bold font-mono tabular-nums text-[#DC2626] dark:text-red-400 mt-1">
-                9999
+                9991
               </div>
               <div className="text-sm text-slate-700 dark:text-slate-300 mt-1">
                 شرطة عُمان السلطانية · هيئة الدفاع المدني والإسعاف (على مدار الساعة)
               </div>
             </div>
             <a
-              href="tel:9999"
+              href="tel:9991"
               className="h-12 px-5 rounded-lg bg-[#DC2626] hover:bg-red-700 text-white font-bold text-sm inline-flex items-center justify-center gap-2 whitespace-nowrap shrink-0 transition-colors"
             >
               <PhoneCall className="w-4 h-4" aria-hidden="true" />
-              <span>اتصال فوري بـ 9999</span>
+              <span>اتصال فوري بـ 9991</span>
             </a>
           </div>
 
@@ -109,7 +109,7 @@ export function Emergency9999Modal({
                 ابدأ بروتوكول الغسل أو الفصل الكهربائي وإخلاء الطلبة قبل أي إجراء إداري.
               </li>
               <li>
-                <span className="font-semibold text-slate-900 dark:text-slate-100">إبلاغ 9999 في الحالات الحرجة:</span>{' '}
+                <span className="font-semibold text-slate-900 dark:text-slate-100">إبلاغ 9991 في الحالات الحرجة:</span>{' '}
                 الحروق الواسعة، رذاذ القلويات والأحماض بالعين، الصدمة الكهربائية، اختناق الغازات، أو الحرائق.
               </li>
               <li>
@@ -127,7 +127,7 @@ export function Emergency9999Modal({
           <div className="border border-slate-200 dark:border-slate-700 rounded-lg p-4 bg-slate-50 dark:bg-slate-800/60">
             <div className="flex items-center justify-between gap-2 mb-2">
               <span className="text-sm font-bold text-slate-900 dark:text-slate-100">
-                نموذج البلاغ الشفهي السريع عند الاتصال بـ 9999
+                نموذج البلاغ الشفهي السريع عند الاتصال بـ 9991
               </span>
               <button
                 type="button"

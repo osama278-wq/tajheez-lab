@@ -482,7 +482,7 @@ export default function App() {
               <span>
                 في الحالات الطارئة المهددة للحياة اتصل مباشرة بالرقم{' '}
                 <strong className="font-mono text-[#DC2626] dark:text-red-400">
-                  9999
+                  9991
                 </strong>{' '}
                 (الدفاع المدني والإسعاف)
               </span>

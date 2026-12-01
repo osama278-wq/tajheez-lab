@@ -29,7 +29,7 @@ function HandoverSheetBody({
               سلطنة عُمان · وزارة التربية والتعليم · نموذج تسليم طبي طارئ (EMS Handover)
             </div>
             <h2 className="text-lg sm:text-xl font-bold mt-0.5">
-              بطاقة تسليم مصاب للإسعاف (9999) / قسم الطوارئ بالمستشفى
+              بطاقة تسليم مصاب للإسعاف (9991) / قسم الطوارئ بالمستشفى
             </h2>
           </div>
         </div>
@@ -167,7 +167,7 @@ function HandoverSheetBody({
           <div className="border border-slate-200 rounded-lg p-2.5">
             <div className="text-[11px] text-slate-500">حالة الاستجابة</div>
             <div className="font-bold text-slate-900 mt-0.5">
-              اتصال 9999: {report.called9999 ? 'نعم' : 'لا'} · الصحة المدرسية:{' '}
+              اتصال 9991: {report.called9999 ? 'نعم' : 'لا'} · الصحة المدرسية:{' '}
               {report.notifiedHealthNurse ? 'نعم' : 'لا'}
             </div>
           </div>
@@ -251,7 +251,7 @@ export function EmsHandoverCardModal({
                 معاينة وطباعة بطاقة التسليم الطبي للإسعاف / المستشفى
               </h2>
               <p className="text-xs text-slate-500 dark:text-slate-400">
-                تُسلّم هذه البطاقة لطاقم الإسعاف (9999) أو طبيب الطوارئ مع إرفاق صحيفة SDS إن وُجدت.
+                تُسلّم هذه البطاقة لطاقم الإسعاف (9991) أو طبيب الطوارئ مع إرفاق صحيفة SDS إن وُجدت.
               </p>
             </div>
             <div className="flex items-center gap-2 shrink-0">
@@ -279,7 +279,7 @@ export function EmsHandoverCardModal({
               <span>تصميم طباعة نظيف ومضبوط لورقة A4 واحدة</span>
               <span className="inline-flex items-center gap-1 font-mono font-bold text-[#DC2626]">
                 <PhoneCall className="w-3.5 h-3.5" aria-hidden="true" />
-                9999
+                9991
               </span>
             </div>
             <HandoverSheetBody report={report} linkedSds={linkedSds} />

@@ -261,7 +261,7 @@ export function SdsEmergencyModal({
                 className="h-8 px-3 rounded-lg bg-[#DC2626] hover:bg-red-700 text-white text-xs font-bold inline-flex items-center gap-1.5 cursor-pointer"
               >
                 <PhoneCall className="w-3.5 h-3.5" aria-hidden="true" />
-                <span>اتصال 9999 · نظام طارئ</span>
+                <span>اتصال 9991 · نظام طارئ</span>
               </button>
             </div>
           </section>

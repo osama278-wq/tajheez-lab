@@ -935,7 +935,7 @@ export function SimulatorReportsView({
                 >
                   <option value="بسيط">بسيط (تم التعامل داخل المختبر)</option>
                   <option value="متوسط">متوسط (استدعى الممرض المدرسي/الإدارة)</option>
-                  <option value="طارئ حرج">طارئ حرج (استدعى 9999 أو الإخلاء)</option>
+                  <option value="طارئ حرج">طارئ حرج (استدعى 9991 أو الإخلاء)</option>
                 </select>
               </div>
 
@@ -1171,7 +1171,7 @@ export function SimulatorReportsView({
                     }
                     className="w-4 h-4 accent-[#DC2626]"
                   />
-                  <span>تم الاتصال بالدفاع المدني والإسعاف (9999)</span>
+                  <span>تم الاتصال بالدفاع المدني والإسعاف (9991)</span>
                 </label>
                 <label className="inline-flex items-center gap-2 cursor-pointer">
                   <input

@@ -18,7 +18,7 @@ const WALL_CARD_STORAGE_KEY = 'oman_lab_shield_wall_card_v1';
 const DEFAULT_WALL_PROFILE: WallCardProfile = {
   schoolName: 'مدرسة ................................ للتعليم الأساسي',
   labName: 'مختبر العلوم / الكيمياء رقم ( ... )',
-  technicianPhone: '9999 (الطوارئ) / هاتف الإدارة: ..............',
+  technicianPhone: '9991 (الطوارئ) / هاتف الإدارة: ..............',
   assemblyPoint: 'ساحة الطابور الرئيسية — بوابة الإخلاء رقم ( ١ )',
 };
 
@@ -28,7 +28,11 @@ function loadWallProfile(): WallCardProfile {
     if (!raw) return DEFAULT_WALL_PROFILE;
     const parsed = JSON.parse(raw);
     if (parsed && typeof parsed === 'object') {
-      return { ...DEFAULT_WALL_PROFILE, ...parsed };
+      const merged = { ...DEFAULT_WALL_PROFILE, ...parsed };
+      if (typeof merged.technicianPhone === 'string') {
+        merged.technicianPhone = merged.technicianPhone.replaceAll('9999', '9991');
+      }
+      return merged;
     }
   } catch {
     // fallback
@@ -61,7 +65,7 @@ function WallPosterSheetContent({ profile }: { profile: WallCardProfile }) {
             الدفاع المدني والإسعاف
           </div>
           <div className="text-2xl font-bold font-mono tabular-nums leading-none mt-0.5">
-            9999
+            9991
           </div>
         </div>
       </div>
@@ -119,7 +123,7 @@ function WallPosterSheetContent({ profile }: { profile: WallCardProfile }) {
             ٣. الصدمة الكهربائية (240V)
           </div>
           <p className="text-slate-800">
-            اضغط <strong>قاطع الطوارئ الأحمر</strong> أولاً، اتصل بـ <strong>9999</strong>، وابدأ CPR (100–120/د) عند غياب التنفس.
+            اضغط <strong>قاطع الطوارئ الأحمر</strong> أولاً، اتصل بـ <strong>9991</strong>، وابدأ CPR (100–120/د) عند غياب التنفس.
           </p>
           <p className="text-[#DC2626] font-bold">
             ممنوع: لمس المصاب قبل فصل الكهرباء أو رش الماء · النقل للمستشفى 100%.
@@ -143,7 +147,7 @@ function WallPosterSheetContent({ profile }: { profile: WallCardProfile }) {
             ٥. الغازات السامة وانسكاب الزئبق
           </div>
           <p className="text-slate-800">
-            إخلاء فوري للهواء الطلق وتنبيه 9999. في انسكاب الزئبق: أطفئ التكييف واجمع بقطارة + مسحوق الكبريت.
+            إخلاء فوري للهواء الطلق وتنبيه 9991. في انسكاب الزئبق: أطفئ التكييف واجمع بقطارة + مسحوق الكبريت.
           </p>
           <p className="text-[#DC2626] font-bold">
             ممنوع: المكنسة الكهربائية أو الكنس العادي للزئبق أو دخوله المصارف.
@@ -179,7 +183,7 @@ function WallPosterSheetContent({ profile }: { profile: WallCardProfile }) {
             تُعلّق هذه البطاقة في مكان بارز قرب باب المختبر ومحطة غسل العين · مرجع التبليغ الرسمي: نظام (طارئ)
           </span>
           <span className="font-mono font-bold text-[#DC2626]">
-            9999 · OMAN CDAA
+            9991 · OMAN CDAA
           </span>
         </div>
       </div>
@@ -362,7 +366,7 @@ export function EmergencyWallPosterModal({
                   <span>معاينة حية لبطاقة الجدار (تُطبع بخلفية بيضاء عالية التباين)</span>
                   <span className="inline-flex items-center gap-1 font-mono text-[#DC2626] font-bold">
                     <PhoneCall className="w-3.5 h-3.5" aria-hidden="true" />
-                    9999
+                    9991
                   </span>
                 </div>
                 <WallPosterSheetContent profile={profile} />

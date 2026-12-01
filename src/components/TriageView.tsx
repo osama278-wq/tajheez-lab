@@ -523,7 +523,7 @@ export function TriageView({
                 className="h-10 px-4 rounded-lg bg-white hover:bg-red-50 text-[#DC2626] text-xs font-bold inline-flex items-center justify-center gap-1.5 whitespace-nowrap shrink-0 cursor-pointer transition-colors"
               >
                 <PhoneCall className="w-4 h-4" aria-hidden="true" />
-                <span>اتصال 9999 · نظام طارئ</span>
+                <span>اتصال 9991 · نظام طارئ</span>
               </button>
             </div>
 

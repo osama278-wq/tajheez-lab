@@ -292,7 +292,7 @@ test('validateIncidentReport catches missing required fields and accepts valid O
     severity: 'طارئ حرج',
     involvedMaterial: 'هيدروكسيد الصوديوم 1M',
     injuredCount: 1,
-    actionsTaken: 'تم غسل العين فوراً في محطة غسل العين لمدة 20 دقيقة متواصلة والتواصل مع 9999.',
+    actionsTaken: 'تم غسل العين فوراً في محطة غسل العين لمدة 20 دقيقة متواصلة والتواصل مع 9991.',
     called9999: true,
     notifiedHealthNurse: true,
     technicianName: 'أ. خالد المعولي',
